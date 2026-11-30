@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Anuve Visuals – Photo Editing & Editor Hiring</title>
+<meta name="description" content="Anuve Visuals: professional photo editing, retouching, colour grading and background removal in Kolkata, India. Also hiring freelance photo editors.">
+<meta name="keywords" content="Anuve Visuals, photo editing Kolkata, photo retouching, background removal, wedding photo editing, photo editor jobs">
+<meta property="og:title" content="Anuve Visuals – Photo Editing & Hiring">
+<meta property="og:description" content="Beautiful photo edits, fast delivery. Editors, apply now!">
+<meta property="og:type" content="website">
+<style>
+:root{--bg:#fbf8f4;--card:#fff;--tx:#1d1b20;--mut:#6b6670;--ac:#e2552d;--ac2:#7a3cff;--bd:#e9e3da;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121014;--card:#1c1920;--tx:#f4f0ea;--mut:#a39dab;--bd:#2c2832}}
+:root[data-theme="dark"]{--bg:#121014;--card:#1c1920;--tx:#f4f0ea;--mut:#a39dab;--bd:#2c2832}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--tx);font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.w{max-width:1050px;margin:auto;padding:0 20px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:18px 0}
+.logo{font-weight:800;font-size:20px}.logo b{color:var(--ac)}
+nav div a{margin-left:18px;font-size:14px;color:var(--mut)}
+.btn{display:inline-block;background:linear-gradient(135deg,var(--ac),var(--ac2));color:#fff;padding:13px 24px;border-radius:999px;font-weight:600;border:0;cursor:pointer;font-size:15px}
+.btn.o{background:none;border:1.5px solid var(--bd);color:var(--tx)}
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:36px;align-items:center;padding:40px 0 60px}
+h1{font-size:clamp(34px,6vw,58px);line-height:1.08;letter-spacing:-1.5px}
+h1 span{background:linear-gradient(135deg,var(--ac),var(--ac2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--mut);margin:18px 0 26px;font-size:18px}
+.ba{position:relative;aspect-ratio:4/3;border-radius:22px;overflow:hidden;border:1px solid var(--bd)}
+.ba div{position:absolute;inset:0}
+.sc{background:radial-gradient(circle at 70% 28%,#ffd27a 0 9%,transparent 10%),linear-gradient(180deg,#f7a26b,#7a3cff 62%,#2a1a4a 62%)}
+.raw{background:radial-gradient(circle at 70% 28%,#d8d8d2 0 9%,transparent 10%),linear-gradient(180deg,#a7a7a3,#6e6e72 62%,#444 62%);clip-path:inset(0 50% 0 0)}
+.tag{position:absolute;top:12px;font-size:12px;background:#000a;color:#fff;padding:3px 10px;border-radius:99px;z-index:2}
+.ba input{position:absolute;inset:auto 0 12px;width:80%;margin:auto;z-index:3;left:0;right:0}
+h2{font-size:clamp(26px,4vw,38px);letter-spacing:-.8px;margin-bottom:8px}
+.sub{color:var(--mut);margin-bottom:30px}
+section{padding:50px 0}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.c{background:var(--card);border:1px solid var(--bd);border-radius:18px;padding:24px}
+.c .i{font-size:28px}.c h3{margin:8px 0 4px;font-size:18px}.c p{color:var(--mut);font-size:15px}
+.price{font-size:32px;font-weight:800}.price small{font-size:14px;color:var(--mut);font-weight:400}
+.hot{border:2px solid var(--ac)}
+.hire{background:var(--card);border:1px solid var(--bd);border-radius:26px;padding:34px;display:grid;grid-template-columns:1fr 1.1fr;gap:34px}
+.hire ul{list-style:none;padding:0;margin-top:16px}.hire li{margin:8px 0;color:var(--mut)}.hire li::before{content:"✓ ";color:var(--ac);font-weight:700}
+label{display:block;font-size:13px;color:var(--mut);margin:12px 0 4px}
+input[type=text],input[type=email],input[type=url],select,textarea{width:100%;padding:12px 14px;border-radius:12px;border:1.5px solid var(--bd);background:var(--bg);color:var(--tx);font:inherit}
+textarea{min-height:90px}
+footer{text-align:center;color:var(--mut);padding:40px 0;font-size:14px}
+@media(max-width:760px){.hero,.hire{grid-template-columns:1fr}nav div a:not(.btn){display:none}}
+</style>
+</head>
+<body>
+<div class="w">
+<nav><a class="logo" href="#">Anuve<b>.</b>Visuals</a><div><a href="#services">Services</a><a href="#pricing">Pricing</a><a href="#join">Hiring</a><a class="btn" href="#join">Apply / Order</a></div></nav>
+
+<header class="hero">
+<div>
+<h1>Your photos, <span>edited beautifully.</span></h1>
+<p>Retouching, colour grading and background removal — fast turnaround, friendly prices. We’re also hiring editors. Join the team!</p>
+<a class="btn" href="#join">Get started</a> <a class="btn o" href="#join">Work with us</a>
+</div>
+<div class="ba" aria-label="Before and after slider">
+<div class="sc"></div><div class="raw" id="raw"></div>
+<span class="tag" style="left:12px">Before</span><span class="tag" style="right:12px">After</span>
+<input type="range" min="0" max="100" value="50" id="sl" aria-label="Slide">
+</div>
+</header>
+
+<section id="services">
+<h2>What we do</h2><p class="sub">Everything your photos need to stand out.</p>
+<div class="g">
+<div class="c"><div class="i">✨</div><h3>Photo Retouching</h3><p>Skin, blemishes, flyaways — natural and clean.</p></div>
+<div class="c"><div class="i">🎨</div><h3>Colour Grading</h3><p>Moody, bright or cinematic looks that match your brand.</p></div>
+<div class="c"><div class="i">✂️</div><h3>Background Removal</h3><p>Sharp cut-outs for products, profiles and posters.</p></div>
+<div class="c"><div class="i">💍</div><h3>Wedding & Events</h3><p>Bulk editing with a consistent style across hundreds of photos.</p></div>
+</div>
+</section>
+
+<section id="pricing">
+<h2>Simple pricing</h2><p class="sub">Edit these numbers to your own rates.</p>
+<div class="g">
+<div class="c"><h3>Basic</h3><div class="price">₹49 <small>/ photo</small></div><p>Colour correction, crop, light fixes.</p></div>
+<div class="c hot"><h3>Pro ★</h3><div class="price">₹149 <small>/ photo</small></div><p>Full retouch + colour grade + 24h delivery.</p></div>
+<div class="c"><h3>Bulk</h3><div class="price">Custom</div><p>50+ photos, weddings, brands. Message us for a quote.</p></div>
+</div>
+</section>
+
+<section id="join">
+<div class="hire">
+<div>
+<h2>Hire us or join us</h2>
+<p class="sub" style="margin-bottom:0">Need edits? Or are you an editor looking for work? Fill the form — it opens your email app with everything filled in.</p>
+<ul><li>Freelance &amp; remote friendly</li><li>Open to beginners with a good eye</li><li>Photoshop, Lightroom, Snapseed, Canva welcome</li><li>Send a portfolio link and we’ll reply</li></ul>
+</div>
+<form id="f" onsubmit="return go(event)">
+<label>I want to…</label>
+<select id="t"><option>Apply as an editor</option><option>Order photo editing</option></select>
+<label>Full name</label><input type="text" id="n" required>
+<label>Email</label><input type="email" id="e" required>
+<label>Portfolio / Instagram / Drive link</label><input type="url" id="p" placeholder="https://">
+<label>Tell us a bit</label><textarea id="m"></textarea>
+<br><button class="btn" type="submit">Send</button>
+</form>
+</div>
+</section>
+<footer>© 2026 Anuve Visuals · Kolkata, India</footer>
+</div>
+<script>
+var sl=document.getElementById('sl'),raw=document.getElementById('raw');
+sl.addEventListener('input',function(){raw.style.clipPath='inset(0 '+(100-sl.value)+'% 0 0)'});
+function go(ev){ev.preventDefault();
+var v=function(i){return document.getElementById(i).value};
+var b='Name: '+v('n')+'\nEmail: '+v('e')+'\nLink: '+v('p')+'\n\n'+v('m');
+location.href='mailto:anushka.halder.work@gmail.com?subject='+encodeURIComponent(v('t')+' – '+v('n'))+'&body='+encodeURIComponent(b);
+return false}
+</script>
+</body>
+</html>
